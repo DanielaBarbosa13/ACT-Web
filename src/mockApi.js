@@ -1,4 +1,3 @@
-
 const techStocks = ['AAPL', 'GOOGL', 'MSFT', 'AMZN', 'TSLA', 'NVDA', 'META', 'NFLX', 'ADBE', 'CRM'];
 const cryptoAssets = ['BTC', 'ETH', 'SOL'];
 

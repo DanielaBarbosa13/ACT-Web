@@ -7,7 +7,7 @@ import { Typography } from '@mui/material';
 ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend, ArcElement);
 
 const FinancialReport = ({ predictions }) => {
-  // --- THIS IS THE DATA PREPARATION LOGIC THAT WAS MISSING ---
+  
   const allAssets = [...predictions.stocks, ...predictions.crypto];
   
   const barChartData = {
@@ -21,7 +21,7 @@ const FinancialReport = ({ predictions }) => {
       {
         label: 'AI Predicted Price ($)',
         data: allAssets.map(asset => asset.predictedPrice),
-        backgroundColor: 'rgba(127, 86, 217, 0.6)', // Using our theme's primary color
+        backgroundColor: 'rgba(127, 86, 217, 0.6)', 
       },
     ],
   };
@@ -38,16 +38,16 @@ const FinancialReport = ({ predictions }) => {
       {
         data: [signalCounts.BUY, signalCounts.SELL, signalCounts.HOLD],
         backgroundColor: [
-          '#12B76A', // Green for BUY (from our theme)
-          '#F04438', // Red for SELL (from our theme)
-          '#98A2B3', // Grey for HOLD (from our theme)
+          '#12B76A', 
+          '#F04438', 
+          '#98A2B3', 
         ],
-        borderColor: '#101828', // Match the dark background
+        borderColor: '#101828', 
         borderWidth: 2,
       },
     ],
   };
-  // --- END OF MISSING LOGIC ---
+
 
   const chartOptions = {
     responsive: true,

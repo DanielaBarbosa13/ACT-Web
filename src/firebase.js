@@ -1,10 +1,8 @@
-// src/firebase.js
-
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-// Your web app's Firebase configuration
+// Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyDZq4J23PijgTLuCuwEnEuP9Br-0nbCKwo",
   authDomain: "act-web-project.firebaseapp.com",

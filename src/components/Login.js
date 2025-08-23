@@ -20,9 +20,6 @@ const Login = () => {
         setError('');
         try {
             const userCredential = await signInWithEmailAndPassword(auth, email, password);
-            // --- DEBUGGING SPY ---
-            // This will tell us if the login with Firebase was successful.
-            console.log("Login component: Firebase login successful!", userCredential.user);
 
         } catch (error) {
             setError(error.message);

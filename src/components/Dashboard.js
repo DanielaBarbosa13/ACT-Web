@@ -18,7 +18,7 @@ import VisibilityIcon from '@mui/icons-material/Visibility';
 import DeleteIcon from '@mui/icons-material/Delete';
 
 // Custom Component Imports
-import GlassCard from './GlassCard'; // We now import our reusable GlassCard
+import GlassCard from './GlassCard'; // import the reusable GlassCard
 import ClientPortfolio from './ClientPortfolio';
 
 const Dashboard = ({ user }) => {
@@ -62,7 +62,7 @@ const Dashboard = ({ user }) => {
                 <Button onClick={() => setSelectedClient(null)} sx={{ mb: 2 }}>
                     &larr; Back to Dashboard
                 </Button>
-                {/* We'll refactor ClientPortfolio next to match the new style */}
+                {/* refactor ClientPortfolio next to match the new style */}
                 <ClientPortfolio client={selectedClient} />
             </Container>
         );

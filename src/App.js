@@ -14,7 +14,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import { auth } from './firebase';
 import { onAuthStateChanged, signOut } from "firebase/auth";
 
-import theme from './theme'; // Import our new dark theme
+import theme from './theme'; 
 
 import Dashboard from './components/Dashboard';
 import Login from './components/Login';

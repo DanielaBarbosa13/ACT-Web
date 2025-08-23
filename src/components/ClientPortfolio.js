@@ -135,7 +135,7 @@ const ClientPortfolio = ({ client }) => {
                     </GlassCard>
                 </Grid>
 
-                {/* --- THIS IS THE NEW SECTION TO DISPLAY ACTIVE ALERTS --- */}
+                {/* --- SECTION TO DISPLAY ACTIVE ALERTS LIST --- */}
                 {alerts.length > 0 && (
                     <Grid item xs={12} md={6}>
                         <GlassCard>

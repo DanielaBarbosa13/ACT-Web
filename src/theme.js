@@ -1,26 +1,24 @@
-// src/theme.js
-
 import { createTheme } from '@mui/material/styles';
 
 const theme = createTheme({
   palette: {
-    mode: 'dark', // The most important switch!
+    mode: 'dark', 
     primary: {
-      main: '#7F56D9', // A vibrant, modern purple for accents
+      main: '#7F56D9', // accent color
     },
     background: {
-      default: '#101828', // A very deep, near-black blue
-      paper: 'rgba(29, 41, 57, 0.5)', // THE GLASS EFFECT: A semi-transparent dark blue
+      default: '#101828', 
+      paper: 'rgba(29, 41, 57, 0.5)', // THE GLASS EFFECT
     },
     text: {
       primary: '#FFFFFF',
-      secondary: '#98A2B3', // A lighter grey for secondary text
+      secondary: '#98A2B3', // lighter grey for secondary text
     },
     success: {
-      main: '#12B76A', // A bright green for 'BUY' signals
+      main: '#12B76A', // green for 'BUY' signals
     },
     error: {
-      main: '#F04438', // A clean red for 'SELL' signals
+      main: '#F04438', // red for 'SELL' signals
     },
   },
   typography: {
@@ -38,7 +36,7 @@ const theme = createTheme({
         },
       },
     },
-    // We'll define our custom GlassCard styles later
+    
   },
 });
 
